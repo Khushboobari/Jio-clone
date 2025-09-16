@@ -1,0 +1,422 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.nav-section {
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    .logo-section{
+        display: flex;
+        margin-left: 150px;
+        div{
+        font-size: 50px;
+        font-weight: bold;
+        color: #DA2441;
+
+    }
+    img{
+        margin-top: 10px;
+        height: 38px;
+    }
+    
+    }
+    ul {
+        width: 40%;
+        font-size: 18px;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 30px;
+       
+        li a{
+            color: #000;
+            text-decoration: none
+            ;
+        }
+    }
+    .icons{
+        font-size: 20px;
+        margin-left: 400px;
+        display: flex;
+        gap: 20px;
+     
+        .user-icon{
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            background-color: #E7EBF8;
+            color: #0F3CC9;
+           padding-top: 4px;
+           padding-left: 2px;
+        }
+    }
+}
+swiper-container {
+      width: 80%;
+      height: 80%;
+      border-radius: 20px;
+      margin-inline: 150px;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+     
+    }
+.section-two{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    .box-section{
+        height: 170px;
+        width: 64%;
+        display: flex;
+        background-color: #3900AD;
+        padding-block: 24px;
+        padding-inline: 40px;
+        border-radius: 20px;
+        .img-glasses{
+            height: 160px;
+            width: 180px;
+            img{
+               height: 120px;
+               width: 160px;
+            }
+        }
+        .box-text{
+         color: white;
+         display: flex;
+         flex-direction: column;
+         gap: 10px;
+         
+         button{
+            height: 40px;
+            width: 120px;
+            font-weight: bold;
+            border-radius: 20px;
+            background-color: #3900AD;
+            color: #fff;
+            border: 1px solid whitesmoke;
+            margin-top: 10px;
+         }
+         button:hover{
+            background-color: #fff;
+            color: #000;
+         }
+        }
+
+    }
+}
+.section-third{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+   
+
+    .Recharge-section{
+       height: 200px;
+       width: 60%;
+       display: flex;
+       align-items: center;
+       flex-direction: column;
+       gap: 30px;
+       h1{
+        font-size: 40px;
+        font-weight: 900;
+       }
+       .btn{
+        height: 40px;
+        width: 200px;
+        background-color: #F5F5F5;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 20px;
+        gap: 20px;
+
+        
+        .btn1{
+            height: 36px;
+            width:110px ;
+            margin: 2px;
+            background-color: #0F3CC9;
+            border-radius: 20px;
+            color: white;
+            text-align: center;
+            padding-top: 10px;
+        }
+       }
+       .Proceed-btn{
+        display: flex;
+        gap: 20px;
+
+       .input-btn{
+        height: 42px;
+        width: 250px;
+        border: 1px solid grey;
+        border-radius: 10px;
+        padding-left: 10px;
+         input{
+            height: 40px;
+            width: 200px;
+            margin-left: 8px;
+            border: none;
+           outline: none;
+         }
+       }
+       button{
+            height: 40px;
+            width: 90px;
+            border-radius: 20px;
+            background-color: #0F3CC9;
+            border: none;
+            color: white;
+            font-weight: 600;
+         }
+       }
+      
+
+       
+    }
+    .Recharge-section2{
+        height: 100px;
+        width: 80%;
+        display: grid;
+        grid-template-columns: repeat(5,100px);
+        justify-content: center;
+        margin-top: 100px;
+       .get{
+        height: 90px;
+        width:100px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        
+
+       }
+        .circle{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            padding: 10px;
+            
+            
+            /* transition: 1s ease-in 1s; */
+            img{
+                height: 30px;
+                
+            
+            }
+            p{
+                width: 100px;
+                font-size: 14px;
+                
+            }
+           }
+           
+           
+        }
+    }
+    
+.section-fourth{
+      height: 140vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      
+
+      .left-side{
+        height: 120vh;
+        width: 600px;
+        border-radius: 20px;
+        h3{
+            font-size: 26px;
+            color: #fff;
+            }
+        h1{
+            font-size: 42px;
+            color: #fff;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            border-radius:20px ;
+            background-color: #0F3CC9;
+            color: white;
+            border: none;
+        }
+        button:hover{
+            background-color: #9EB5FA;
+            color: #000;
+        }
+        
+        
+      }
+      .right-side{
+        height: 120vh;
+        width: 600px;
+        border-radius: 20px;
+    
+        
+        h1{
+            font-size: 42px;
+            color: #000;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            border-radius:20px ;
+            background-color: #0F3CC9;
+            color: white;
+            border: none;
+        }
+        button:hover{
+            background-color: #9EB5FA;
+            color: #000;
+        }
+        }
+        }
+      
+
+.feature-section{
+    color: white;
+    .text-content{
+        width: 50%;
+    }
+    .image-content {
+        height: 70vh;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+       img{
+        border-radius: 20px;
+       }
+      
+    }
+    h1{
+            font-size: 40px;
+            font-weight: 800;
+        }
+        
+        }
+        
+.section-five{
+      height: 140vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+
+      .left-side{
+        height: 90vh;
+        width: 600px;
+        border-radius: 20px;
+        h3{
+            font-size: 26px;
+            color: #fff;
+            }
+        h1{
+            font-size: 35px;
+            font-weight: bold;
+            color: #fff;
+        }
+        p{
+            color: white;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            border-radius:20px ;
+            background-color: #0F3CC9;
+            color: white;
+            border: none;
+        }
+        button:hover{
+            background-color: #9EB5FA;
+            color: #000;
+        }
+        
+        
+      }
+      .right-side{
+        height: 90vh;
+        width: 600px;
+        border-radius: 20px;
+    
+        
+        h1{
+            font-size: 35px;
+            color: #000;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            border-radius:20px ;
+            background-color: #0F3CC9;
+            color: white;
+            border: none;
+        }
+        button:hover{
+            background-color: #9EB5FA;
+            color: #000;
+        }
+        }
+        }
+      
+    
+
+@media (max-width: 768px) {
+    .nav-section{
+        padding: 10px 40px;
+        width: 100%;
+
+        ul li a{
+            display: none;
+        }
+        .logo-section{
+            margin: 0;
+        }
+    }
+    
+    .box-section{
+        width: 90%;
+        gap: none;
+        padding: 20px;
+       }
+    .box-text{
+        font-size: 15px;
+         
+    } 
+    
+ .section-fourth{
+    flex-direction: column;
+ }
+    
+}
